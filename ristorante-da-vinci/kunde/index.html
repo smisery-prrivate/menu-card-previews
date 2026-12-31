@@ -110,10 +110,31 @@ footer {
   .price { font-size: 12px; }
 }
 
-.cap { position:absolute; left:0; right:0; bottom:0; padding:3px 5px; background:rgba(0,0,0,.6); color:#fff;
-  font-family:system-ui,sans-serif; font-size:8px; line-height:1.2; text-align:center;
-  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 @media print { html,body{height:297mm;} .page{height:297mm !important; min-height:0 !important; overflow:hidden; page-break-after:auto; break-after:auto;} }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -123,39 +144,40 @@ footer {
     <h1>Ristorante Da Vinci</h1>
     <p class="tagline">Italienisch · Fulda</p>
     <div class="addr">Gemüsemarkt 8 · 36037 Fulda</div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
 
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-garnelen-pfanne.jpg" alt="Garnelen Pfanne" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-garnelen-pfanne.jpg" alt="Garnelen Pfanne" /></div>
     <div class="meta">
       <div class="row"><h2>Garnelen Pfanne</h2><span class="price">18,90 €</span></div>
       <div class="section">Antipasti</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-bistecca-ai-ferri.jpg" alt="Bistecca ai Ferri" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-bistecca-ai-ferri.jpg" alt="Bistecca ai Ferri" /></div>
     <div class="meta">
       <div class="row"><h2>Bistecca ai Ferri</h2><span class="price">29,90 €</span></div>
       <div class="section">Fleisch</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-margherita.jpg" alt="Margherita" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-margherita.jpg" alt="Margherita" /></div>
     <div class="meta">
       <div class="row"><h2>Margherita</h2><span class="price">10,90 €</span></div>
       <div class="section">Pizza</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-gnocchi-da-vinci.jpg" alt="Gnocchi Da Vinci" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-gnocchi-da-vinci.jpg" alt="Gnocchi Da Vinci" /></div>
     <div class="meta">
       <div class="row"><h2>Gnocchi Da Vinci</h2><span class="price">13,90 €</span></div>
       <div class="section">Pasta</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-antipasti-da-vinci.jpg" alt="Antipasti Da Vinci" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-antipasti-da-vinci.jpg" alt="Antipasti Da Vinci" /></div>
     <div class="meta">
       <div class="row"><h2>Antipasti Da Vinci</h2><span class="price">18,90 €</span></div>
       <div class="section">Antipasti</div>

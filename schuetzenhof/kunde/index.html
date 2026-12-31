@@ -71,23 +71,6 @@ h1 { margin:8px 0 4px; font-size:28px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -118,6 +101,30 @@ footer {
   h2 { font-size: 13px; }
   .price { font-size: 12px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -127,39 +134,40 @@ footer {
     <h1>Gasthof Schützenhof</h1>
     <p class="tagline">Traditionsgaststätte · Hünfeld bei Fulda</p>
     <div class="addr">Fuldaer Berg 3, 36088 Hünfeld<br>+49 6652 2216 · <a href="https://schuetzenhof-huenfeld.de/" style="color:inherit">schuetzenhof-huenfeld.de</a></div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
 
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-grillpfaennchen.jpg" alt="Schützenhofs Grillpfännchen — Medaillons, Schweinefilet, Hühnerbrust · Kroketten" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-grillpfaennchen.jpg" alt="Schützenhofs Grillpfännchen — Medaillons, Schweinefilet, Hühnerbrust · Kroketten" /></div>
     <div class="meta">
       <div class="row"><h2>Schützenhofs Grillpfännchen — Medaillons, Schweinefilet, Hühnerbrust · Kroketten</h2><span class="price">30,90 €</span></div>
       <div class="section">Spezialitäten</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-jaeger-schnitzel.jpg" alt="Schnitzel Jäger Art — mit Pommes Frites" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-jaeger-schnitzel.jpg" alt="Schnitzel Jäger Art — mit Pommes Frites" /></div>
     <div class="meta">
       <div class="row"><h2>Schnitzel „Jäger Art“ — mit Pommes Frites</h2><span class="price">19,90 €</span></div>
       <div class="section">Schweineschnitzel aus der Oberschale</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-rumpsteak-chef.jpg?v=2" alt="Rumpsteak wie der Chef es mag — Pommes Frites" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-rumpsteak-chef.jpg?v=2" alt="Rumpsteak wie der Chef es mag — Pommes Frites" /></div>
     <div class="meta">
       <div class="row"><h2>Rumpsteak „wie der Chef es mag“ — Kräuterbutter Café de Paris · Röstzwiebeln · Pommes Frites</h2><span class="price">32,20 €</span></div>
       <div class="section">Argentinisches Angus Rind</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-cordon-bleu.jpg" alt="Cordon Bleu — Käse und Schinken · Pommes Frites" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-cordon-bleu.jpg" alt="Cordon Bleu — Käse und Schinken · Pommes Frites" /></div>
     <div class="meta">
       <div class="row"><h2>Cordon Bleu — Käse und Schinken · Pommes Frites</h2><span class="price">23,30 €</span></div>
       <div class="section">Schweineschnitzel aus der Oberschale</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-kaesespaetzle.jpg" alt="Rhöner Käsespätzle — mit Röstzwiebeln" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-kaesespaetzle.jpg" alt="Rhöner Käsespätzle — mit Röstzwiebeln" /></div>
     <div class="meta">
       <div class="row"><h2>Rhöner Käsespätzle — mit Röstzwiebeln</h2><span class="price">15,50 €</span></div>
       <div class="section">Spezialitäten</div>

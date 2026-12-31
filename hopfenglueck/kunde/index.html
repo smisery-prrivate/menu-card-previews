@@ -71,23 +71,6 @@ h1 { margin:8px 0 4px; font-size:28px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -113,6 +96,30 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
   h2 { font-size: 13px; }
   .price { font-size: 12px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -122,38 +129,39 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
     <h1>Brauereigaststätte HOPFENGLÜCK</h1>
     <p class="tagline">Brauereigaststätte · Fulda-Frauenberg</p>
     <div class="addr">Leipziger Str. 12 · 36037 Fulda-Frauenberg<br>+49 661 93366200 · hopfenglueck-fulda.de</div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-rinderroulade.jpg" alt="Hochstiftliche Rinderroulade" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-rinderroulade.jpg" alt="Hochstiftliche Rinderroulade" /></div>
     <div class="meta">
       <div class="row"><h2>Hochstiftliche Rinderroulade</h2><span class="price">25,50 €</span></div>
       <div class="section">Sattmacher</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-kaesespaetzle.jpg" alt="Käsespätzlepfanne vegetarisch mit Röstzwiebeln" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-kaesespaetzle.jpg" alt="Käsespätzlepfanne vegetarisch mit Röstzwiebeln" /></div>
     <div class="meta">
       <div class="row"><h2>Käsespätzlepfanne vegetarisch mit Röstzwiebeln</h2><span class="price">16,50 €</span></div>
       <div class="section">Sattmacher</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-kaiserschmarrn.jpg" alt="Der absolute Schmarrnsinn — Kaiserschmarrn mit Apfelmus" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-kaiserschmarrn.jpg" alt="Der absolute Schmarrnsinn — Kaiserschmarrn mit Apfelmus" /></div>
     <div class="meta">
       <div class="row"><h2>Der absolute Schmarrnsinn — Kaiserschmarrn mit Apfelmus</h2><span class="price">12,50 €</span></div>
       <div class="section">Sudpause – Dessert</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-bierkutscher-burger.jpg" alt="Bierkutscher Burger" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-bierkutscher-burger.jpg" alt="Bierkutscher Burger" /></div>
     <div class="meta">
       <div class="row"><h2>Bierkutscher Burger</h2><span class="price">23,50 €</span></div>
       <div class="section">Sattmacher</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-brauhaus-steak.jpg" alt="Brauhaus-Steak — 250 g Roastbeef, Brauhaus Pommes, Grillgemüse" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-brauhaus-steak.jpg" alt="Brauhaus-Steak — 250 g Roastbeef, Brauhaus Pommes, Grillgemüse" /></div>
     <div class="meta">
       <div class="row"><h2>Brauhaus-Steak — 250 g Roastbeef, Brauhaus Pommes, Grillgemüse</h2><span class="price">36,00 €</span></div>
       <div class="section">Sattmacher</div>

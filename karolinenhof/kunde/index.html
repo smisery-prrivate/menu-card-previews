@@ -71,23 +71,6 @@ h1 { margin:8px 0 4px; font-size:28px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -116,6 +99,30 @@ footer {
   .dish { border-radius: 8px; grid-template-columns: 38% 1fr; }
   h2 { font-size: 13px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -125,39 +132,40 @@ footer {
     <h1>Karolinenhof</h1>
     <p class="tagline">Wirtshaus · Künzell bei Fulda</p>
     <div class="addr">Am Karolinenhof 1 · 36093 Künzell<br>+49 661 9336307 · <a href="https://www.karolinenhof-kuenzell.de/" style="color:inherit">karolinenhof-kuenzell.de</a></div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
 
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-garnelen.jpg" alt="12 Garnelen — Black Tiger, Knoblauch in Öl, dazu Baguette" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-garnelen.jpg" alt="12 Garnelen — Black Tiger, Knoblauch in Öl, dazu Baguette" /></div>
     <div class="meta">
       <div class="row"><h2>12 Garnelen — Black Tiger, Knoblauch in Öl, dazu Baguette</h2></div>
       <div class="section">Speisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-rumpsteak.jpg" alt="Argentinisches Rumpsteak ca. 250 g mit Kräuterbutter" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-rumpsteak.jpg" alt="Argentinisches Rumpsteak ca. 250 g mit Kräuterbutter" /></div>
     <div class="meta">
       <div class="row"><h2>Argentinisches Rumpsteak ca. 250 g mit Kräuterbutter</h2></div>
       <div class="section">Speisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-markkloesschensuppe.jpg" alt="Markklößchensuppe mit Eierstich" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-markkloesschensuppe.jpg" alt="Markklößchensuppe mit Eierstich" /></div>
     <div class="meta">
       <div class="row"><h2>Markklößchensuppe mit Eierstich</h2></div>
       <div class="section">Speisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-cordon-bleu.jpg" alt="Cordon bleu vom Schwein mit Salatteller" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-cordon-bleu.jpg" alt="Cordon bleu vom Schwein mit Salatteller" /></div>
     <div class="meta">
       <div class="row"><h2>Cordon bleu vom Schwein mit Salatteller</h2></div>
       <div class="section">Speisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-knoblauch-schnitzel.jpg" alt="Knoblauch-Schnitzel (Knoblauch-Sahnesoße) mit Salatteller" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-knoblauch-schnitzel.jpg" alt="Knoblauch-Schnitzel (Knoblauch-Sahnesoße) mit Salatteller" /></div>
     <div class="meta">
       <div class="row"><h2>Knoblauch-Schnitzel (Knoblauch-Sahnesoße) mit Salatteller</h2></div>
       <div class="section">Speisen</div>

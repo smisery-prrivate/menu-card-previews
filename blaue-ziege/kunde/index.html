@@ -71,23 +71,6 @@ h1 { margin:8px 0 4px; font-size:28px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -118,6 +101,30 @@ footer {
   h2 { font-size: 13px; }
   .price { font-size: 12px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -127,39 +134,40 @@ footer {
     <h1>Blaue Ziege</h1>
     <p class="tagline">Regional &amp; modern · Petersberg bei Fulda</p>
     <div class="addr">Rathausplatz 2 · 36100 Petersberg<br>+49 661 86206530 · <a href="https://blaue-ziege.de/" style="color:inherit">blaue-ziege.de</a></div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
 
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-rinderroulade.jpg?v=4" alt="Rinderroulade „Oma Manuelas Art“ — Klöße · Preiselbeeren-Rotkohl · Speck, Senf und Gurke" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-rinderroulade.jpg?v=4" alt="Rinderroulade „Oma Manuelas Art“ — Klöße · Preiselbeeren-Rotkohl · Speck, Senf und Gurke" /></div>
     <div class="meta">
       <div class="row"><h2>Rinderroulade „Oma Manuelas Art“ — Klöße · Preiselbeeren-Rotkohl · Speck, Senf und Gurke</h2><span class="price">22,00 €</span></div>
       <div class="section">Hauptspeisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-ochsenbacke.jpg?v=4" alt="In Rotwein geschmorte Ochsenbacke — Kürbisstampf · Wurzelgemüse · Kartoffelchips" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-ochsenbacke.jpg?v=4" alt="In Rotwein geschmorte Ochsenbacke — Kürbisstampf · Wurzelgemüse · Kartoffelchips" /></div>
     <div class="meta">
       <div class="row"><h2>In Rotwein geschmorte Ochsenbacke — Kürbisstampf · Wurzelgemüse · Kartoffelchips</h2><span class="price">25,00 €</span></div>
       <div class="section">Hauptspeisen</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-kuerbis-creme-sueppchen.jpg?v=4" alt="Kürbis-Creme-Süppchen vom Hokkaido — Apfelwürfel · Kresse (vegan)" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-kuerbis-creme-sueppchen.jpg?v=4" alt="Kürbis-Creme-Süppchen vom Hokkaido — Apfelwürfel · Kresse (vegan)" /></div>
     <div class="meta">
       <div class="row"><h2>Kürbis-Creme-Süppchen vom Hokkaido — Apfelwürfel · Kresse (vegan)</h2><span class="price">8,50 €</span></div>
       <div class="section">Vegan &amp; Vegetarisch</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-creme-brulee-sauerkirsche.jpg?v=4" alt="Crème brûlée von der Sauerkirsche — Espresso-Eis · Mirabellen" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-creme-brulee-sauerkirsche.jpg?v=4" alt="Crème brûlée von der Sauerkirsche — Espresso-Eis · Mirabellen" /></div>
     <div class="meta">
       <div class="row"><h2>Crème brûlée von der Sauerkirsche — Espresso-Eis · Mirabellen</h2><span class="price">9,50 €</span></div>
       <div class="section">Süßes zum Abschluss</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-tagliatelle-vegane-bolognese.jpg?v=4" alt="Tagliatelle mit veganer Bolognese — Karotte · Lauch · Kirschtomaten · Sellerie · Zitrone (vegan)" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-tagliatelle-vegane-bolognese.jpg?v=4" alt="Tagliatelle mit veganer Bolognese — Karotte · Lauch · Kirschtomaten · Sellerie · Zitrone (vegan)" /></div>
     <div class="meta">
       <div class="row"><h2>Tagliatelle mit veganer Bolognese — Karotte · Lauch · Kirschtomaten · Sellerie · Zitrone (vegan)</h2><span class="price">17,50 €</span></div>
       <div class="section">Vegan &amp; Vegetarisch</div>

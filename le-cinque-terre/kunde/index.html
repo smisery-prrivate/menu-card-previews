@@ -111,10 +111,31 @@ footer {
   .price { font-size: 12px; }
 }
 
-.cap { position:absolute; left:0; right:0; bottom:0; padding:3px 5px; background:rgba(0,0,0,.6); color:#fff;
-  font-family:system-ui,sans-serif; font-size:8px; line-height:1.2; text-align:center;
-  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 @media print { html,body{height:297mm;} .page{height:297mm !important; min-height:0 !important; overflow:hidden; page-break-after:auto; break-after:auto;} }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -124,39 +145,40 @@ footer {
     <h1>Le Cinque Terre Ristorante</h1>
     <p class="tagline">Ristorante · Fulda</p>
     <div class="addr">Kanalstraße 47 · 36037 Fulda</div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
 
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-bruschetta.jpg" alt="Bruschetta" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-bruschetta.jpg" alt="Bruschetta" /></div>
     <div class="meta">
       <div class="row"><h2>Bruschetta</h2><span class="price">7,00 €</span></div>
       <div class="section">Crostini</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-carpaccio.jpg" alt="Carpaccio di Manzo" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-carpaccio.jpg" alt="Carpaccio di Manzo" /></div>
     <div class="meta">
       <div class="row"><h2>Carpaccio di Manzo</h2><span class="price">15,00 €</span></div>
       <div class="section">Antipasti</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-antipasto.jpg" alt="Antipasto „Le Cinque Terre“ (2 Pers.)" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-antipasto.jpg" alt="Antipasto „Le Cinque Terre“ (2 Pers.)" /></div>
     <div class="meta">
       <div class="row"><h2>Antipasto „Le Cinque Terre“ (2 Pers.)</h2><span class="price">25,50 €</span></div>
       <div class="section">Antipasti</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-misto-pesce.jpg" alt="Misto di Pesce „Le Cinque Terre“" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-misto-pesce.jpg" alt="Misto di Pesce „Le Cinque Terre“" /></div>
     <div class="meta">
       <div class="row"><h2>Misto di Pesce „Le Cinque Terre“</h2><span class="price">29,00 €</span></div>
       <div class="section">Fisch</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-carbonara.jpg" alt="Spaghetti Carbonara (Roma Art)" /><div class="cap">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-carbonara.jpg" alt="Spaghetti Carbonara (Roma Art)" /></div>
     <div class="meta">
       <div class="row"><h2>Spaghetti Carbonara (Roma Art)</h2><span class="price">16,50 €</span></div>
       <div class="section">Primi</div>

@@ -69,23 +69,6 @@ h1 { margin:8px 0 4px; font-size:26px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -109,6 +92,30 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
   h2 { font-size: 13px; }
   .price { font-size: 12px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -118,38 +125,39 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
     <h1>heimat. Fulda</h1>
     <p class="tagline">Heimatküche · Fulda</p>
     <div class="addr">Buttermarkt 2–6 · 36037 Fulda<br>+49 661 95273597 · info@heimat-fulda.de · <a href="https://heimat-fulda.de/" style="color:inherit">heimat-fulda.de</a></div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-schwartenmagen-burger.jpg" alt="Hochrhöner Schwartenmagen-Burger mit Spiegelei – Schwartenmagen, eingelegte Zwiebeln, Röstzwiebeln, Kräuter, dazu Krautsalat" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-schwartenmagen-burger.jpg" alt="Hochrhöner Schwartenmagen-Burger mit Spiegelei – Schwartenmagen, eingelegte Zwiebeln, Röstzwiebeln, Kräuter, dazu Krautsalat" /></div>
     <div class="meta">
       <div class="row"><h2>Hochrhöner Schwartenmagen-Burger mit Spiegelei – Schwartenmagen, eingelegte Zwiebeln, Röstzwiebeln, Kräuter, dazu Krautsalat</h2></div>
       <div class="section">aus der Schüssel</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-stulle-neuenberg.jpg" alt="Stulle „Neuenberg“ – Frischkäse, Wildkräutersalat, Bergkäse, Avocadocreme, eingelegte Zwiebeln, Salatgurke" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-stulle-neuenberg.jpg" alt="Stulle „Neuenberg“ – Frischkäse, Wildkräutersalat, Bergkäse, Avocadocreme, eingelegte Zwiebeln, Salatgurke" /></div>
     <div class="meta">
       <div class="row"><h2>Stulle „Neuenberg“ – Frischkäse, Wildkräutersalat, Bergkäse, Avocadocreme, eingelegte Zwiebeln, Salatgurke</h2></div>
       <div class="section">Stullen mit Rhöner Bauernbrot</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-kaese-tapas.jpg" alt="Tapas nach Wahl – Bergkäse, Frischkäse &amp; Kochkäse mit Röstzwiebeln, dazu Rhöner Bauernbrot" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-kaese-tapas.jpg" alt="Tapas nach Wahl – Bergkäse, Frischkäse &amp; Kochkäse mit Röstzwiebeln, dazu Rhöner Bauernbrot" /></div>
     <div class="meta">
       <div class="row"><h2>Tapas nach Wahl – Bergkäse, Frischkäse &amp; Kochkäse mit Röstzwiebeln, dazu Rhöner Bauernbrot</h2></div>
       <div class="section">Tapas</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-tapas-brett-wurst-ei.jpg" alt="Tapas nach Wahl – Lachsschinken, Fuldaer Schwartenmagen, Pfefferbeißer, Spiegelei, Frischkäse, Avocado-Creme, Senf &amp; Brot" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-tapas-brett-wurst-ei.jpg" alt="Tapas nach Wahl – Lachsschinken, Fuldaer Schwartenmagen, Pfefferbeißer, Spiegelei, Frischkäse, Avocado-Creme, Senf &amp; Brot" /></div>
     <div class="meta">
       <div class="row"><h2>Tapas nach Wahl – Lachsschinken, Fuldaer Schwartenmagen, Pfefferbeißer, Spiegelei, Frischkäse, Avocado-Creme, Senf &amp; Brot</h2></div>
       <div class="section">Tapas</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-stulle-strammer-lukas.jpg" alt="Stulle „Strammer Lukas“ – Butter, Spiegelei, Röstzwiebeln, mit Käse" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-stulle-strammer-lukas.jpg" alt="Stulle „Strammer Lukas“ – Butter, Spiegelei, Röstzwiebeln, mit Käse" /></div>
     <div class="meta">
       <div class="row"><h2>Stulle „Strammer Lukas“ – Butter, Spiegelei, Röstzwiebeln, mit Käse</h2></div>
       <div class="section">Stullen mit Rhöner Bauernbrot</div>

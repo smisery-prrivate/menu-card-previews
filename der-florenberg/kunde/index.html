@@ -71,23 +71,6 @@ h1 { margin:8px 0 4px; font-size:28px; font-weight:700; line-height:1.05; }
   object-position: center;
   background: #1a1a1a;
 }
-.thumb .disclaimer {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 1;
-  margin: 0;
-  padding: 4px 4px 5px;
-  font-family: system-ui, sans-serif;
-  font-size: 9px;
-  font-weight: 600;
-  color: #f5ebe0;
-  line-height: 1.2;
-  text-align: center;
-  background: rgba(15,15,15,0.92);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 .meta {
   display: flex; flex-direction: column; justify-content: center;
   padding: 8px 10px 8px 0; min-width: 0;
@@ -113,6 +96,30 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
   h2 { font-size: 13px; }
   .price { font-size: 12px; }
 }
+.ki-banner {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  border-radius: 8px;
+}
+@media print {
+  .ki-banner { font-size: 14px; padding: 3mm 5mm; }
+}
+@media screen {
+  .page { height: auto; min-height: max(720px, calc(100vh - 32px)); }
+  .list { flex: 1 0 auto; }
+  .dish { flex: 1 0 auto; min-height: 120px; grid-template-rows: minmax(0, 1fr); }
+  .thumb { min-height: 0; }
+  .meta { padding-top: 10px; padding-bottom: 10px; overflow-wrap: anywhere; }
+  .meta h2 { font-size: 14px; }
+  .meta .price { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -122,38 +129,39 @@ h2 { margin:0; font-size: clamp(12px, 2.1vh, 16px); color: var(--accent); line-h
     <h1>Der Florenberg</h1>
     <p class="tagline">Hotel · Restaurant · Künzell</p>
     <div class="addr">Am Florenberg 2 · 36093 Künzell</div>
+    <div class="ki-banner">KI-generiertes Sample, keine Garantie</div>
   </header>
   <div class="list">
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-wirtshausschnitzel.jpg" alt="Florenberger Wirtshausschnitzel" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-wirtshausschnitzel.jpg" alt="Florenberger Wirtshausschnitzel" /></div>
     <div class="meta">
       <div class="row"><h2>Florenberger Wirtshausschnitzel</h2><span class="price">21,80 €</span></div>
       <div class="section">Fleischeslust</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-steak-salat.jpg" alt="Steak-Salat Maredo" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-steak-salat.jpg" alt="Steak-Salat Maredo" /></div>
     <div class="meta">
       <div class="row"><h2>Steak-Salat Maredo</h2><span class="price">32 €</span></div>
       <div class="section">Fleischeslust</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-wiener-schnitzel.jpg" alt="Wiener Schnitzel vom Kalb" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-wiener-schnitzel.jpg" alt="Wiener Schnitzel vom Kalb" /></div>
     <div class="meta">
       <div class="row"><h2>Wiener Schnitzel vom Kalb</h2><span class="price">26,50 €</span></div>
       <div class="section">Fleischeslust</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-pasta-gemuese.jpg" alt="Pasta-Gemüse" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-pasta-gemuese.jpg" alt="Pasta-Gemüse" /></div>
     <div class="meta">
       <div class="row"><h2>Pasta-Gemüse</h2><span class="price">13,80 €</span></div>
       <div class="section">Frisch, Grün & Gesund</div>
     </div>
   </article>
   <article class="dish">
-    <div class="thumb"><img src="../assets/ai-salat-florenberg.jpg" alt="Salat Florenberg" /><div class="disclaimer">KI-generiertes Sample, keine Garantie</div></div>
+    <div class="thumb"><img src="../assets/ai-salat-florenberg.jpg" alt="Salat Florenberg" /></div>
     <div class="meta">
       <div class="row"><h2>Salat Florenberg</h2><span class="price">16,80 €</span></div>
       <div class="section">Frisch, Grün & Gesund</div>
